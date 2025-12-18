@@ -1,0 +1,34 @@
+\documentclass[12pt]{scrartcl}
+\usepackage[spicy, fancy, homework]{rishubh}
+
+\title{\textit{Putnam and Beyond}}
+\subtitle{Selected Solutions}
+\author{Rishubh Thaper}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\tableofcontents
+
+\section{Methods of Proof}
+\subsection{Argument by Contradiction}
+\begin{problem}
+
+\end{problem}
+\subsection{Induction}
+\setcounter{problem}{12}
+\begin{problem}
+Prove that $\abs{\sin x} \le n\abs{\sin x}$ for any real number $x$ and positive integer $n$.
+\end{problem}
+\begin{solution}
+We proceed by induction on $n$. The base case $n=1$ is trivial, so assume that the inequality holds for $n=k$. Then, for $n=k+1$, we have \begin{align}
+\abs{\sin[(n+1)x]} &=\abs{\sin nx\cos x + \cos nx \sin x} \\
+&\le \abs{\sin nx}\abs{\cos x} + \abs{\cos nx}\abs{\sin x} \\
+&\le n\abs{\sin x} + \abs{\sin x} \\
+&= (n+1)\abs{\sin x},
+\end{align}
+where in step (1), we used the angle-sum identity for sine, in step (2) we used the triangle inequality, and in step (3) we used the induction hypothesis and the fact that $\abs{\cos nx} \le 1$. This completes the induction.
+\end{solution}
+
+\end{document}
